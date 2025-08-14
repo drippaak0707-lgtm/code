@@ -1,0 +1,2 @@
+# code
+student registration
